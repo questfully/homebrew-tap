@@ -1,7 +1,7 @@
 cask "sidebarai" do
-  version "1.0.11"
-  sha256 "6f505991da2ff0d511c7e5672b0aaa9020c73ec90e8534399cf324a631be4c90"
-  url "https://github.com/questfully/SideBarAI/releases/download/v1.0.11/SideBarAI-1.0.11.zip"
+  version "1.0.12"
+  sha256 "9d2a969507fa7a3322c711479e15cd5ef8a25fe091f30f9a89b1110d67f9aaa9"
+  url "https://github.com/questfully/SideBarAI/releases/download/v1.0.12/SideBarAI-1.0.12.zip"
   name "SideBarAI"
   desc "Native macOS menu-bar utility"
   homepage "https://github.com/questfully/SideBarAI"
