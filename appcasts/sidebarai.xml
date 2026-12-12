@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel>
-<title>SideBarAI Updates</title><link>https://github.com/ngzhenghui94/SideBarAI</link><description>Signed Apple Silicon updates</description>
-<item><title>SideBarAI 1.0.8</title><sparkle:version>9</sparkle:version>
-<sparkle:shortVersionString>1.0.8</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-<enclosure url="https://github.com/ngzhenghui94/SideBarAI/releases/download/v1.0.8/SideBarAI-1.0.8.zip" length="3060939" type="application/octet-stream" sparkle:edSignature="4GwO9U5gzlctC7QcXQubyuStAhuP2H5rj9KvC8V4rD+SOyIFbcxJBmLF7FGirg6Zt9ajHSUkY959PvaU0yXACw=="></enclosure></item>
+<title>SideBarAI Updates</title><link>https://github.com/questfully/SideBarAI</link><description>Signed Apple Silicon updates</description>
+<item><title>SideBarAI 1.0.10</title><sparkle:version>11</sparkle:version>
+<sparkle:shortVersionString>1.0.10</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<enclosure url="https://github.com/questfully/SideBarAI/releases/download/v1.0.10/SideBarAI-1.0.10.zip" length="3052803" type="application/octet-stream" sparkle:edSignature="lg2xl+xK8b1GQw7LtkxjmhjGWyEkPa5waWJUAq9akDOHQZFeaq4RrEInBxwdFHe9FFGvjGDEJlPJ+bx863qiBQ=="></enclosure></item>
 </channel></rss><!-- sparkle-signatures:
-edSignature: 6rzokh4tOZRr5naOvOeL+TICVhKj3jZGqxu3BjUhLROqj6ZhTeYJUpWh8SB2kpyNBDtmPI2rvk51/ckPJQtIDg==
-length: 1031
+edSignature: 8/7PuQl3cmzUf91bNx6c2kyjtEpjAtrToufeQxTxgdj+E2bObrOWskEjaKxr3DQ2TpBoeH8DLOgvTcSZStwaDA==
+length: 1032
 -->
