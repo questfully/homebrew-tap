@@ -1,6 +1,6 @@
 cask "swissknife" do
-  version "1.8.3"
-  sha256 "943a3570677ab0ccc5c9d68d710930b309d389adc078a5bf98c3a3d67890f39b"
+  version "1.8.4"
+  sha256 "1b3d0c486c08724a7397e161bfd9aeb8943db75c7542bff1e5c98bb827c3d2ba"
 
   url "https://github.com/questfully/homebrew-tap/releases/download/swissknife-v#{version}/swissKnife-#{version}-arm64.zip"
   name "swissKnife"

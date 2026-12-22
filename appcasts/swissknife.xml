@@ -3,17 +3,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <title>swissKnife Updates</title>
-    <link>https://github.com/ngzhenghui94/homebrew-tap</link>
+    <link>https://github.com/questfully/homebrew-tap</link>
     <description>Signed swissKnife updates for Apple Silicon.</description>
     <item>
-      <title>swissKnife 1.8.3</title>
-      <sparkle:version>12</sparkle:version>
-      <sparkle:shortVersionString>1.8.3</sparkle:shortVersionString>
+      <title>swissKnife 1.8.4</title>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>1.8.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/ngzhenghui94/homebrew-tap/releases/download/swissknife-v1.8.3/swissKnife-1.8.3-arm64.zip" length="29210057" type="application/octet-stream" sparkle:edSignature="IIBte4aQ+TI1bWbcYMzlv0thFhVqeETY4tlnrQ6n2ONlC9n2qDkla8R0hpOO6PYagRBDyFkbekRPkromoKezCQ=="></enclosure>
+      <enclosure url="https://github.com/questfully/homebrew-tap/releases/download/swissknife-v1.8.4/swissKnife-1.8.4-arm64.zip" length="29528414" type="application/octet-stream" sparkle:edSignature="b/NqM//hy7xu34sFPT487eHje0n8Fzh5wb2rD3BiEQAceYyOF1buhIZmi/aU/rv9DHadZ8RhMySnT6jrg6HlBQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: sbHgQqFKA+CGJ0nglA0E5O4nvdAHbAfVtqqH0/tPgaDXG0hkcKZ8a4fqNwLMoy2aATzh5PV8wKE51EzvKH9kCw==
-length: 1137
+edSignature: 7YWfQEP7squ7TcHswhsIpZuTHuPJqQ3DnoXyuN8jABeM75J3rKsgxzSa+UhXf4RploOc4N+rokYOha20OcuHBw==
+length: 1133
 -->
