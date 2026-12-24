@@ -2,10 +2,11 @@
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel>
 <title>SideBarAI Updates</title><link>https://github.com/questfully/SideBarAI</link><description>Signed Apple Silicon updates</description>
-<item><title>SideBarAI 1.1.1</title><sparkle:version>17</sparkle:version>
+<item><title>SideBarAI 1.1.1</title><description sparkle:format="markdown">**Please update.** Versions up to 1.0.14 saved the Claude login token in plain text in the app's own cache on your Mac. Version 1.1.1 no longer does this, and deletes the old cache file the first time it opens.</description>
+<sparkle:version>17</sparkle:version>
 <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
 <enclosure url="https://github.com/questfully/SideBarAI/releases/download/v1.1.1/SideBarAI-1.1.1.zip" length="3461436" type="application/octet-stream" sparkle:edSignature="bWuTJTEGBR3MhXE+OcKHUkSKBX76UgFRqtteSHuSloldG7QhUsCrVC5dXH9OhaGvzzx3tbPJK02IFEK3j9i5AA=="></enclosure></item>
 </channel></rss><!-- sparkle-signatures:
-edSignature: 69kCZ91V17lJYhPKL5KI3dSmg/Zg9eeeOSqXVTDAYRsxLGkmx37R2octLWnD7Ap/YuEoEntEat5vlv4IX7xpBw==
-length: 1028
+edSignature: ub05QS4TnXq8O1VC+vd2xkFOGO6WqMLDjMPR6iJOHE02Z7mWVq7fMMvlkK6ZBU1BedHJ1Zu1RjPS4h+Mp8nFDQ==
+length: 1292
 -->
